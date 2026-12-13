@@ -1,0 +1,20 @@
+[project]
+name = "customer-churn-prediction"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "numpy>=2.4.6",
+    "pandas>=3.1.2",
+    "polars>=2.2.0",
+    "pyarrow>=26.0.1",
+    "scikit-learn>=1.9.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
